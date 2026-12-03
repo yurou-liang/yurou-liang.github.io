@@ -1,7 +1,7 @@
 ---
-title: "Your Name"
-subtitle: "Mathematical Statistician"
-image: "images/Picture.png"
+title: "Yurou Liang"
+subtitle: "PhD Student in Mathematical Statistics, TU Munich"
+image: "images/Passfoto.JPG"
 execute: 
   echo: false
   warning: false
@@ -9,40 +9,48 @@ about:
   template: trestles
   links:
     - icon: github
-      href: https://github.com/yourname
+      href: https://github.com/yurou-liang
     - icon: linkedin
-      href: https://linkedin.com/in/your_linkedin_page
-    - text: '<i class="ai ai-orcid fa-lg"></i>'
-      href: https://orcid.org/0000-0000-0000-0000
-    - text: '<i class="ai ai-google-scholar fa-lg"></i>'
-      href: https://scholar.google.com/yourname
+      href: https://www.linkedin.com/in/yurou-liang-582495231/
+    - icon: envelope
+      href: mailto:yurou.liang@tum.de
 ---
 
 ### About
 
-I am a NUMBER year PhD student at the chair of Mathematical Statistics at TUM. I am very fortunate to be supervised by [Mathias Drton](https://www.math.cit.tum.de/math/personen/professuren/drton-mathias/) and funded through [FUNDING](https://funding_website). 
+I am a PhD student at the [Chair of Mathematical Statistics](https://portal.fis.tum.de/en/organisations/chair-of-mathematical-statistics-tumam04/) at the Technical University of Munich (TUM), supervised by [Mathias Drton](https://www.math.cit.tum.de/math/personen/professuren/drton-mathias/). I am also a doctoral fellow at [relAI](https://zuseschoolrelai.de/), the Konrad Zuse School of Excellence in Reliable AI.
 
-Before, I was [background].
+My research focuses on causal discovery, graphical models and machine learning, in particular on differentiable, non-parametric methods for learning causal structure, including settings with latent confounding and prior knowledge.
 
-My research focuses on [details]. My perspective has been shaped by [work].
+Before my PhD, I completed my M.Sc. in Mathematics at TUM and my B.Sc. in Mathematics in Business and Economics at the University of Mannheim.
 
-[Curriculum Vitae (01/2002)](content/cv/cv.pdf)
+[Curriculum Vitae](content/cv/cv.pdf)
 
-### Interest
+### Interests
 
-* Graphical Models
+* Causal discovery
+* Graphical models
+* Machine learning and optimization
 
-* Interest 2
+### Publications
+
+* **Yurou Liang**, Oleksandr Zadorozhnyi, Mathias Drton. *Kernel-Based Differentiable Learning of Non-Parametric Directed Acyclic Graphical Models.* PGM 2024 (PMLR). [paper](https://proceedings.mlr.press/v246/liang24a.html) · [code](https://github.com/yurou-liang/RKHS-DAGMA)
+
+See [Research](pages/research.qmd) for ongoing work and projects.
 
 ### Education
 
-* (expected winter / 2003) PhD in Mathematical Statistics, Advisor: Mathias Drton, *TU Munich, Germany*
+* PhD in Mathematical Statistics, 2024 – present (expected 2027) <br>
+  *Technical University of Munich, Germany*. Advisor: Mathias Drton
 
-* Master [in Mathematics], 2002, *University, Country* <br>
-Visiting Student, 2003 - 2004, *University Exchange, Country*
+* M.Sc. in Mathematics, 2021 – 2024 <br>
+  *Technical University of Munich, Germany*
 
-* Bachelor [in Mathematics], 2000, *University, Country*
+* B.Sc. in Mathematics in Business and Economics, 2018 – 2021 <br>
+  *University of Mannheim, Germany*
 
-### Experience 
+### Experience
 
-* Internship / Role, 1998 – 1999, *Company, City*
+* Data Scientist Intern, 04/2023 – 09/2023, *Commerzbank, Frankfurt am Main*
+* Working Student, Risk Management, 10/2021 – 12/2022, *Ernst & Young, Munich*
+* Tutor for Linear Algebra I, 09/2019 – 02/2020, *University of Mannheim*

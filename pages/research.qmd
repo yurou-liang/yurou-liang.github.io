@@ -9,14 +9,21 @@ h4 a {
 
 # Publications
 
-#### Paper Name
-**Your Name**, Author 2 Name, Author 3 Name. \
-*Accepted at [Venue](https://google.com/)* \
-[arXiv](https://arxiv.org/abs/...), [presentation](./../content/Presentation.pdf), [code](https://doi.org/10.5281/...)
+#### Kernel-Based Differentiable Learning of Non-Parametric Directed Acyclic Graphical Models
+**Yurou Liang**, Oleksandr Zadorozhnyi, Mathias Drton \
+*Proceedings of the 12th International Conference on Probabilistic Graphical Models (PGM 2024), PMLR 246:253–272.* \
+[paper](https://proceedings.mlr.press/v246/liang24a.html), [arXiv](https://arxiv.org/abs/2408.10976), [code](https://github.com/yurou-liang/RKHS-DAGMA)
 
-#### Published Paper Name 2
-**Your Name**, Author 2 \
-*5th conference on Great Statistic (CoGS), 2030.* \
-[paper](https://link_to_publisher), [presentation](./../content/Presentation.pdf), [poster](./../content/Poster.pdf), [code](https://github.com/yourname/repository), [notebook](https://st-mardi.quarto.pub/gmci/online_notebook)
+# Ongoing Work
 
+#### Non-Parametric Causal Discovery with Latent Confounding
+A non-parametric causal model that accounts for latent confounders, with structural identifiability guarantees under ancestral graph assumptions and a differentiable framework for learning causal structure under acyclicity and ancestral or bow-free constraints.
 
+#### Order-Guided Differentiable Causal Discovery with Prior Knowledge
+An order-guided causal model and differentiable learning framework that incorporates prior knowledge about known edges and paths in the causal graph.
+
+# Projects
+
+#### TUM-DI-LAB: Generating Investment Opportunities Using LLMs
+*TUM, in collaboration with FSN Capital Partners* \
+A framework for web scraping, LLM-based keyword generation and company clustering for investment analysis. I implemented the clustering and scoring module based on keyword-derived features and extended it to new industry categories.

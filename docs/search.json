@@ -1,30 +1,16 @@
 [
   {
-    "objectID": "pages/presentations.html",
-    "href": "pages/presentations.html",
-    "title": "Oral",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yurou Liang",
     "section": "",
-    "text": "Oral\n\nName of Meeting (NoM) City (09/2026)\nTitle of Presentation\n\n\nName of Conference 2026. City (08/2026)\nTitle of Presentation\n\n\n\nPoster\n\nName of Meeting (NoM) City (01/2023)\nTitle of Poster\n\n\nName of Conference 2026. City (08/2026)\nTitle of Poster"
+    "text": "About\nI am a PhD student at the Chair of Mathematical Statistics at the Technical University of Munich (TUM), supervised by Mathias Drton. I am also a doctoral fellow at relAI, the Konrad Zuse School of Excellence in Reliable AI.\nMy research focuses on causal discovery, graphical models and machine learning, in particular on differentiable, non-parametric methods for learning causal structure, including settings with latent confounding and prior knowledge.\nBefore my PhD, I completed my M.Sc. in Mathematics at TUM and my B.Sc. in Mathematics in Business and Economics at the University of Mannheim.\nCurriculum Vitae\n\n\nInterests\n\nCausal discovery\nGraphical models\nMachine learning and optimization\n\n\n\nPublications\n\nYurou Liang, Oleksandr Zadorozhnyi, Mathias Drton. Kernel-Based Differentiable Learning of Non-Parametric Directed Acyclic Graphical Models. PGM 2024 (PMLR). paper · code\n\nSee Research for ongoing work and projects.\n\n\nEducation\n\nPhD in Mathematical Statistics, 2024 – present (expected 2027)  Technical University of Munich, Germany. Advisor: Mathias Drton\nM.Sc. in Mathematics, 2021 – 2024  Technical University of Munich, Germany\nB.Sc. in Mathematics in Business and Economics, 2018 – 2021  University of Mannheim, Germany\n\n\n\nExperience\n\nData Scientist Intern, 04/2023 – 09/2023, Commerzbank, Frankfurt am Main\nWorking Student, Risk Management, 10/2021 – 12/2022, Ernst & Young, Munich\nTutor for Linear Algebra I, 09/2019 – 02/2020, University of Mannheim"
   },
   {
     "objectID": "pages/research.html",
     "href": "pages/research.html",
     "title": "Publications",
     "section": "",
-    "text": "Publications\n\nPaper Name\nYour Name, Author 2 Name, Author 3 Name.\nAccepted at Venue\narXiv, presentation, code\n\n\nPublished Paper Name 2\nYour Name, Author 2\n5th conference on Great Statistic (CoGS), 2030.\npaper, presentation, poster, code, notebook"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Your Name",
-    "section": "",
-    "text": "About\nI am a NUMBER year PhD student at the chair of Mathematical Statistics at TUM. I am very fortunate to be supervised by Mathias Drton and funded through FUNDING.\nBefore, I was [background].\nMy research focuses on [details]. My perspective has been shaped by [work].\nCurriculum Vitae (01/2002)\n\n\nInterest\n\nGraphical Models\nInterest 2\n\n\n\nEducation\n\n(expected winter / 2003) PhD in Mathematical Statistics, Advisor: Mathias Drton, TU Munich, Germany\nMaster [in Mathematics], 2002, University, Country  Visiting Student, 2003 - 2004, University Exchange, Country\nBachelor [in Mathematics], 2000, University, Country\n\n\n\nExperience\n\nInternship / Role, 1998 – 1999, Company, City"
-  },
-  {
-    "objectID": "pages/teaching.html",
-    "href": "pages/teaching.html",
-    "title": "Teaching Assistant",
-    "section": "",
-    "text": "Teaching Assistant\n\nLecture Name 1\nSummer 2001\n\n\nLecture Name 2\nWinter 2002\n\n\n\nMaster Students\n\nTitle of Thesis 1\nStudent Name. Summer 2003\n\n\nTitle of Thesis 2\nStudent Name 2. Winter 2004"
+    "text": "Publications\n\nKernel-Based Differentiable Learning of Non-Parametric Directed Acyclic Graphical Models\nYurou Liang, Oleksandr Zadorozhnyi, Mathias Drton\nProceedings of the 12th International Conference on Probabilistic Graphical Models (PGM 2024), PMLR 246:253–272.\npaper, arXiv, code\n\n\n\nOngoing Work\n\nNon-Parametric Causal Discovery with Latent Confounding\nA non-parametric causal model that accounts for latent confounders, with structural identifiability guarantees under ancestral graph assumptions and a differentiable framework for learning causal structure under acyclicity and ancestral or bow-free constraints.\n\n\nOrder-Guided Differentiable Causal Discovery with Prior Knowledge\nAn order-guided causal model and differentiable learning framework that incorporates prior knowledge about known edges and paths in the causal graph.\n\n\n\nProjects\n\nTUM-DI-LAB: Generating Investment Opportunities Using LLMs\nTUM, in collaboration with FSN Capital Partners\nA framework for web scraping, LLM-based keyword generation and company clustering for investment analysis. I implemented the clustering and scoring module based on keyword-derived features and extended it to new industry categories."
   }
 ]

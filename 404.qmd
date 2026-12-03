@@ -1,33 +1,7 @@
 ---
 title: "404 - Page Not Found"
-execute: 
-  echo: false
-  message: false
-  warning: false
 ---
-
-```{r setup}
-source("_common.R")
-```
-
-:::float-left
-
-<br>
-<center>
-<img src="images/404-hippo.png" width=350>
-</center>
-
-# Whoops!
 
 ### The requested page does not exist 😔
 
-<br>
-
-```{r}
-icon_link(
-    text = "Return to home",
-    url  = "https://your_website.com/"
-)
-```
-
-:::
+[Return to home](/yurou-website/)
