@@ -11,6 +11,7 @@ project:
   resources:
     - "content/"
     - "css"
+    - "google2bc21a5f8008dcfd.html"
 
 
 website:
