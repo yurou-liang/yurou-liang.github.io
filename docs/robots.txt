@@ -1,1 +1,1 @@
-Sitemap: https://yurou-liang.github.io/yurou-website/sitemap.xml
+Sitemap: https://yurou-liang.github.io/sitemap.xml

@@ -21,7 +21,7 @@ website:
     title: "Yurou Liang"
     description: "I am a 3rd year PhD student at the chair of Mathematical Statistics at the Technical University of Munich (TUM), under the supervision of Prof. Mathias Drton."
     image: images/Passfoto.JPG
-  site-url: "https://yurou-liang.github.io/yurou-website"
+  site-url: "https://yurou-liang.github.io"
   favicon: images/favicon.png
   search:
     location: navbar
