@@ -16,8 +16,8 @@ h4 a {
 
 # Ongoing Work
 
-#### Non-Parametric Causal Discovery with Latent Confounding
-A non-parametric causal model that accounts for latent confounders, with structural identifiability guarantees under ancestral graph assumptions and a differentiable framework for learning causal structure under acyclicity and ancestral or bow-free constraints.
+#### Non-Parametric Causal Discovery with Latent Confounders
+A non-parametric causal model that accounts for latent confounders, together with identifiability results and a differentiable framework for learning causal structure with hidden confounding.
 
 #### Order-Guided Differentiable Causal Discovery with Prior Knowledge
 An order-guided causal model and differentiable learning framework that incorporates prior knowledge about known edges and paths in the causal graph.
